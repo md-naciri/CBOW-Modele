@@ -1,15 +1,14 @@
-# TP : Modèle Skip-gram, ACP et K-means
+# Word embeddings: Skip-gram, PCA and k-means
 
-Ce projet est le travail pratique à rendre pour le cours de NLP / Deep Learning.
+Modèle Skip-gram entraîné avec PyTorch, puis embeddings visualisés avec l'ACP et regroupés avec K-means.
 
-**Enseignant :** M. Zakariae EN-NAIMANI  
 
 ---
 
-## 📝 Travail Réalisé
+## 📝 Ce que fait le projet
 
 ### Étape 1 : Passage de CBOW à Skip-gram
-* Modification du code PyTorch partagé en classe.
+* Adaptation d'un modèle CBOW en PyTorch vers Skip-gram.
 * Adaptation des données d'apprentissage : transformation du format en paires `(Mot cible -> Mots du contexte)`.
 * Entraînement du modèle Skip-gram pour obtenir les embeddings (vecteurs) des mots.
 
